@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>MiraInk</title></head>
+<body>
+<h1>MiraInk 0.9</h1>
+<p><a href="#es">Español</a> · <a href="#en">English</a></p>
+<section id="es">
+<h2>Idioma</h2>
+<p>Arriba a la derecha, junto al menú de archivos, elegí <b>Español</b>, <b>English</b> o
+<b>Auto</b>. El panel cambia en el momento. Pulsá <b>Guardar</b> para recordar el idioma
+en este equipo. En modo automático se usa español si Qt está en español e inglés en los
+demás casos. Las miras y sus nombres se conservan.</p>
+<p>El mismo ZIP sirve para Krita 5.3 con PyQt5 y Krita 6 con PyQt6 en Windows, Linux y macOS.
+El complemento usa la versión de Qt que carga Krita.</p>
+<p>Abrí un dibujo, pulsá <b>B</b> y mové el puntero sobre el lienzo. La mira marca
+dónde pinta el pincel. Su tamaño es independiente del grosor del trazo.</p>
+<h2>Guardá distintas versiones de una mira</h2>
+<ol>
+<li>En <b>Herramientas → Guiones → MiraInk…</b> ajustá una mira. Pulsá
+<b>Guardar como…</b>, escribí un nombre y aceptá. Repetí para crear otra variante.</li>
+<li>Para usarla cada vez que elijas un pincel, seleccioná la configuración en la fila
+<b>Pincel actual</b>. Elegí <b>Sin asignar</b> si preferís usar General.</li>
+<li>Pulsá <b>Guardar</b> para conservar los cambios. <b>Cancelar</b> descarta las ediciones del panel.</li>
+</ol>
+<p>En ventanas angostas, usá <b>Duplicar…</b> para guardar una copia y <b>Más</b>
+para renombrar o eliminar. El selector <b>Diseño</b> reúne todas las formas.</p>
+<p>Usá <b>Ctrl + Alt + Av Pág</b> para avanzar y <b>Ctrl + Alt + Re Pág</b> para retroceder.
+En macOS, usá <b>Comando + Opción</b> en lugar de Ctrl + Alt.
+En los atajos de teclado de Krita, buscá <b>MiraInk</b> para asignar teclas a los accesos
+del 1 al 10. La selección por teclado dura hasta cambiar de pincel o elegir
+<b>Volver a la mira del pincel</b>.</p>
+<h2>Personalizá el cursor</h2>
+<ol>
+<li>Abrí <b>Herramientas → Guiones (Scripts) → MiraInk…</b> y elegí un diseño.</li>
+<li>Elegí una de las 36 muestras, pulsá <b>Elegir…</b> o escribí un color en <b>HEX / RGB</b>.
+Probá <code>#FF479B</code>, <code>#0CF</code> o <code>rgb(255, 71, 155)</code>.</li>
+<li>Mové el cursor sobre los dos fondos para probarlo. Cada diseño tiene sus propios ajustes.
+Por ejemplo, en <b>Aro</b> elegí más de un segmento para ajustar la longitud de los arcos.</li>
+<li>Pulsá <b>Guardar</b> para aplicar los cambios en todas las ventanas.
+<b>Restablecer este diseño</b> conserva los otros estilos.</li>
+</ol>
+<h2>Guardá varias miras con imágenes</h2>
+<p>Junto a <b>Configuración</b>, pulsá <b>Nueva con PNG…</b> o <b>+ PNG…</b> en ventanas
+angostas. Elegí Aurora, Pixel o un PNG estático de hasta 2 MiB y 1024 × 1024 píxeles.
+Poné un nombre, ajustá <b>Punta X</b> y <b>Punta Y</b> y pulsá <b>Guardar</b>.
+El punto blanco de la vista previa marca dónde pinta el pincel.</p>
+<p>Repetí esos pasos para agregar otra mira. En <b>Configuración</b> podés elegirlas
+por nombre y miniatura. <b>Reemplazar PNG…</b> cambia la imagen de la mira abierta y
+centra la punta. <b>Quitar → Guardar</b> elimina su miniatura. El original queda intacto.</p>
+<p>Para alternar diseños o desactivar la mira, buscá <b>MiraInk</b> en los atajos de teclado.
+El contorno del pincel se configura por separado en Krita.</p>
+<h2>Compartir y trasladar miras</h2>
+<p>Abrí <b>Importar / exportar</b> arriba a la derecha. En una ventana angosta se llama
+<b>Archivo</b>. Elegí <b>Exportar mira actual…</b> o <b>Exportar todas las miras con nombre…</b>
+para compartir los diseños visibles como archivo <code>.mira</code>. Revisá sus nombres e imágenes.
+Se incluyen los cambios pendientes. Los pinceles y accesos quedan fuera de la exportación.</p>
+<p>Para cambiar de computadora usá <b>Crear copia de seguridad…</b>. Incluye General,
+asignaciones, accesos numerados y todas las miniaturas. Instalá los pinceles y configurá
+las teclas de cada acceso por separado en Krita.</p>
+<p>Usá <b>Importar archivo…</b> en ambos casos. Las miras compartidas se agregan con nombres
+únicos. Una copia completa reemplaza el borrador del panel después de tu confirmación.
+Revisá el resultado y pulsá <b>Guardar</b> o descartá los cambios con <b>Cancelar</b>.</p>
+<h2>Recuperación</h2>
+<p>Si falla el guardado, dejá abierto el panel, revisá el espacio y los permisos y volvé a
+intentar. Los ajustes quedan juntos en <code>mira_cursor_data/config.json</code> dentro de los
+datos locales de Krita. Buscá <code>mira_cursor_data</code> en la carpeta de datos habitual de tu sistema.</p>
+<ul>
+<li>Windows · <code>%APPDATA%\krita</code></li>
+<li>Linux · <code>~/.local/share/krita/</code></li>
+<li>macOS · <code>~/Library/Application Support/Krita/</code></li>
+</ul>
+<p>Si el archivo está dañado, se intenta abrir <code>config.previous.json</code>.
+Revisá lo recuperado antes de guardar. El archivo dañado se conserva por separado.
+En modo de sólo lectura, cerrá Krita, copiá la carpeta completa a un lugar seguro,
+revisá los permisos y, si hace falta, restaurá una copia válida como <code>config.json</code>.
+Después volvé a abrir Krita. Las copias pueden incluir miniaturas privadas.</p>
+</section>
+<hr>
+<section id="en" lang="en">
+<h2>English</h2>
+<p>To change the language, open <b>Tools → Scripts → MiraInk…</b> and look for
+<b>Auto</b> or <b>Español</b> next to the file menu at the top right. Select <b>English</b>
+to translate the panel instantly. Click <b>Save</b> to remember the choice on this computer.
+Auto uses Spanish when Qt is set to Spanish and English otherwise. Your designs and names stay unchanged.</p>
+<p>The same ZIP works with Krita 5.3 and PyQt5 or Krita 6 and PyQt6 on Windows, Linux and macOS.
+The plugin uses the Qt version loaded by Krita.</p>
+<p>Choose <b>Save as…</b> to name a copy. Under <b>Current brush</b>, pick a saved
+configuration to apply it automatically. Click <b>Save</b> to keep the changes.
+Use <b>Ctrl + Alt + Page Down</b> and <b>Ctrl + Alt + Page Up</b> to cycle through
+saved configurations. On macOS, use <b>Command + Option</b> in place of Ctrl + Alt.
+Bind individual keys to slots 1–10 in Krita's Keyboard Shortcuts.
+Changing brushes restores the automatic assignment. In narrow windows choose <b>Copy…</b>
+to make a new configuration and <b>More</b> to rename or delete it.</p>
+<p>Open a document, press <b>B</b> and move over the canvas. Choose
+<b>Tools → Scripts → MiraInk…</b> and select a design. Use the 36 swatches, the color
+picker or enter a code such as <code>#FF479B</code>, <code>#0CF</code> or
+<code>rgb(255, 71, 155)</code>. Hover over the preview and press <b>Save</b>.
+Each design keeps its own settings. <b>Reset this design</b> only affects the selected design.</p>
+<h3>Save multiple image cursors</h3>
+<p>Next to <b>Configuration</b>, click <b>New from PNG…</b> or <b>+ PNG…</b> in narrow
+windows. Choose Aurora, Pixel or a static PNG up to 2 MiB and 1024 × 1024 pixels.
+Name the cursor, adjust <b>Tip X</b> and <b>Tip Y</b>, then click <b>Save</b>.
+The white dot shows where the brush paints.</p>
+<p>Repeat to add another cursor. Pick a saved cursor by name and thumbnail under
+<b>Configuration</b>. <b>Replace PNG…</b> changes the current image and centers the tip.
+<b>Remove → Save</b> clears its thumbnail. The original file stays unchanged.</p>
+<p>Search for MiraInk in Keyboard Shortcuts to assign keys to Enable and Next style.</p>
+<h3>Sharing and moving cursors</h3>
+<p>Choose <b>Import / export</b> or <b>File</b> in narrow windows. Use
+<b>Export current cursor…</b> or <b>Export all named cursors…</b> to share active designs
+as a <code>.mira</code> file. Check the names and images before sharing. Pending edits
+are included. Brush assignments and slots stay private.</p>
+<p>Choose <b>Create backup…</b> to move General, assignments, slots and all thumbnails
+to another computer. Install brushes and set keyboard combinations separately in Krita.</p>
+<p>Use <b>Import file…</b> for both. Shared cursors get unique names. Restoring a backup
+replaces the entire draft after confirmation. Review the result before clicking
+<b>Save</b> or discard the edits with <b>Cancel</b>.</p>
+<h3>Recovery</h3>
+<p>If saving fails, keep the panel open, check disk space and permissions, then retry.
+Krita stores <code>config.json</code> and <code>config.previous.json</code> in its
+<code>mira_cursor_data</code> folder. Typical parent directories are
+<code>%APPDATA%\krita</code> on Windows, <code>~/.local/share/krita/</code> on Linux
+and <code>~/Library/Application Support/Krita/</code> on macOS.
+Review any recovered settings before saving. In read-only mode, close Krita, copy the entire
+folder to a safe location, check permissions and restore a known good <code>config.json</code>
+if necessary. Reopen Krita. Copies may include private thumbnails.</p>
+</section>
+<p>GPL-3.0-or-later</p>
+</body></html>

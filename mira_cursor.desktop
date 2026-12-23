@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=mira_cursor
+X-Python-2-Compatible=false
+X-Krita-Manual=Manual.html
+Name=MiraInk
+Comment=High-contrast reticles and custom PNG cursors for each brush
+Comment[es]=Miras de alto contraste y cursores PNG personalizados para cada pincel

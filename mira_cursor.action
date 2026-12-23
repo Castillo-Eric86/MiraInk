@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ActionCollection version="2" name="Scripts">
+  <Actions category="Scripts">
+    <text>MiraInk</text>
+    <Action name="mira_cursor_settings">
+      <text>MiraInk…</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_toggle">
+      <text>MiraInk — Enable</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>true</isCheckable>
+    </Action>
+    <Action name="mira_cursor_next">
+      <text>MiraInk — Next style</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_preset_next">
+      <text>MiraInk — Next configuration</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut>Ctrl+Alt+PgDown</shortcut>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_preset_previous">
+      <text>MiraInk — Previous configuration</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut>Ctrl+Alt+PgUp</shortcut>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_preset_auto">
+      <text>MiraInk — Use brush assignment</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_1">
+      <text>MiraInk — Slot 1</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_2">
+      <text>MiraInk — Slot 2</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_3">
+      <text>MiraInk — Slot 3</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_4">
+      <text>MiraInk — Slot 4</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_5">
+      <text>MiraInk — Slot 5</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_6">
+      <text>MiraInk — Slot 6</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_7">
+      <text>MiraInk — Slot 7</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_8">
+      <text>MiraInk — Slot 8</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_9">
+      <text>MiraInk — Slot 9</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+    <Action name="mira_cursor_slot_10">
+      <text>MiraInk — Slot 10</text>
+      <activationFlags>0</activationFlags>
+      <activationConditions>0</activationConditions>
+      <shortcut/>
+      <isCheckable>false</isCheckable>
+    </Action>
+  </Actions>
+</ActionCollection>
